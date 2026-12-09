@@ -1,0 +1,32 @@
+[0.433s] Invoking command in '/home/rupesh/so101_ws/build/so101_moveit_py': PYTHONPATH=/home/rupesh/so101_ws/build/so101_moveit_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rupesh/so101_ws/install/so101_moveit_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/rupesh/so101_ws/build/so101_moveit_py/build
+[0.599s] running develop
+[0.688s] Removing /home/rupesh/so101_ws/install/so101_moveit_py/lib/python3.10/site-packages/so101-moveit-py.egg-link (link to .)
+[0.706s] Invoked command in '/home/rupesh/so101_ws/build/so101_moveit_py' returned '0': PYTHONPATH=/home/rupesh/so101_ws/build/so101_moveit_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rupesh/so101_ws/install/so101_moveit_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/rupesh/so101_ws/build/so101_moveit_py/build
+[0.706s] Invoking command in '/home/rupesh/so101_ws/src/so101_moveit_py': PYTHONPATH=/home/rupesh/so101_ws/build/so101_moveit_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rupesh/so101_ws/install/so101_moveit_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/so101_moveit_py build --build-base /home/rupesh/so101_ws/build/so101_moveit_py/build install --record /home/rupesh/so101_ws/build/so101_moveit_py/install.log --single-version-externally-managed install_data --force
+[0.858s] running egg_info
+[0.858s] writing ../../build/so101_moveit_py/so101_moveit_py.egg-info/PKG-INFO
+[0.859s] writing dependency_links to ../../build/so101_moveit_py/so101_moveit_py.egg-info/dependency_links.txt
+[0.859s] writing entry points to ../../build/so101_moveit_py/so101_moveit_py.egg-info/entry_points.txt
+[0.859s] writing requirements to ../../build/so101_moveit_py/so101_moveit_py.egg-info/requires.txt
+[0.859s] writing top-level names to ../../build/so101_moveit_py/so101_moveit_py.egg-info/top_level.txt
+[0.860s] reading manifest file '../../build/so101_moveit_py/so101_moveit_py.egg-info/SOURCES.txt'
+[0.862s] writing manifest file '../../build/so101_moveit_py/so101_moveit_py.egg-info/SOURCES.txt'
+[0.862s] running build
+[0.862s] running build_py
+[0.862s] creating /home/rupesh/so101_ws/build/so101_moveit_py/build
+[0.862s] creating /home/rupesh/so101_ws/build/so101_moveit_py/build/lib
+[0.862s] creating /home/rupesh/so101_ws/build/so101_moveit_py/build/lib/so101_moveit_py
+[0.862s] copying so101_moveit_py/__init__.py -> /home/rupesh/so101_ws/build/so101_moveit_py/build/lib/so101_moveit_py
+[0.862s] running install
+[0.862s] running install_lib
+[0.862s] creating /home/rupesh/so101_ws/install/so101_moveit_py/lib/python3.10/site-packages/so101_moveit_py
+[0.862s] copying /home/rupesh/so101_ws/build/so101_moveit_py/build/lib/so101_moveit_py/__init__.py -> /home/rupesh/so101_ws/install/so101_moveit_py/lib/python3.10/site-packages/so101_moveit_py
+[0.863s] byte-compiling /home/rupesh/so101_ws/install/so101_moveit_py/lib/python3.10/site-packages/so101_moveit_py/__init__.py to __init__.cpython-310.pyc
+[0.863s] running install_data
+[0.863s] copying resource/so101_moveit_py -> /home/rupesh/so101_ws/install/so101_moveit_py/share/ament_index/resource_index/packages
+[0.863s] copying package.xml -> /home/rupesh/so101_ws/install/so101_moveit_py/share/so101_moveit_py
+[0.863s] running install_egg_info
+[0.864s] Copying ../../build/so101_moveit_py/so101_moveit_py.egg-info to /home/rupesh/so101_ws/install/so101_moveit_py/lib/python3.10/site-packages/so101_moveit_py-0.0.0-py3.10.egg-info
+[0.865s] running install_scripts
+[0.877s] writing list of installed files to '/home/rupesh/so101_ws/build/so101_moveit_py/install.log'
+[0.892s] Invoked command in '/home/rupesh/so101_ws/src/so101_moveit_py' returned '0': PYTHONPATH=/home/rupesh/so101_ws/build/so101_moveit_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rupesh/so101_ws/install/so101_moveit_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/so101_moveit_py build --build-base /home/rupesh/so101_ws/build/so101_moveit_py/build install --record /home/rupesh/so101_ws/build/so101_moveit_py/install.log --single-version-externally-managed install_data --force
