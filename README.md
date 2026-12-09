@@ -88,8 +88,6 @@ SO-101-Robotics/
     └── Simulation screenshots and videos
 ```
 
-*Note: The directory structure above is illustrative. Adapt it to the actual files included in this repository.*
-
 ## Acknowledgements
 
 This project was undertaken as part of my robotics internship at **Larsen & Toubro (L&T), Engineering Design and Research Centre (EDRC), Heavy Civil Infrastructure**.
