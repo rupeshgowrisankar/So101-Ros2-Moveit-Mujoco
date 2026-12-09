@@ -1,0 +1,69 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/rupesh/so101_ws/build/so101_description
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/ament_index/resource_index/package_run_dependencies/so101_description
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/ament_index/resource_index/parent_prefix_path/so101_description
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/environment/ament_prefix_path.sh
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/environment/ament_prefix_path.dsv
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/environment/path.sh
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/environment/path.dsv
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/local_setup.bash
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/local_setup.sh
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/local_setup.zsh
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/local_setup.dsv
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/package.dsv
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/ament_index/resource_index/packages/so101_description
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/cmake/so101_descriptionConfig.cmake
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/cmake/so101_descriptionConfig-version.cmake
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/package.xml
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/launch/display.launch.py
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/launch/gazebo.launch.py
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/urdf/assets/base_motor_holder_so101_v1.part
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/urdf/assets/base_motor_holder_so101_v1.stl
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/urdf/assets/base_so101_v2.part
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/urdf/assets/base_so101_v2.stl
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/urdf/assets/motor_holder_so101_base_v1.part
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/urdf/assets/motor_holder_so101_base_v1.stl
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/urdf/assets/motor_holder_so101_wrist_v1.part
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/urdf/assets/motor_holder_so101_wrist_v1.stl
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/urdf/assets/moving_jaw_so101_v1.part
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/urdf/assets/moving_jaw_so101_v1.stl
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/urdf/assets/rotation_pitch_so101_v1.part
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/urdf/assets/rotation_pitch_so101_v1.stl
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/urdf/assets/sts3215_03a_no_horn_v1.part
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/urdf/assets/sts3215_03a_no_horn_v1.stl
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/urdf/assets/sts3215_03a_v1.part
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/urdf/assets/sts3215_03a_v1.stl
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/urdf/assets/under_arm_so101_v1.part
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/urdf/assets/under_arm_so101_v1.stl
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/urdf/assets/upper_arm_so101_v1.part
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/urdf/assets/upper_arm_so101_v1.stl
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/urdf/assets/waveshare_mounting_plate_so101_v2.part
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/urdf/assets/waveshare_mounting_plate_so101_v2.stl
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/urdf/assets/wrist_roll_follower_so101_v1.part
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/urdf/assets/wrist_roll_follower_so101_v1.stl
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/urdf/assets/wrist_roll_pitch_so101_v2.part
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/urdf/assets/wrist_roll_pitch_so101_v2.stl
+-- Symlinking: /home/rupesh/so101_ws/install/so101_description/share/so101_description/urdf/so101_new_calib.urdf

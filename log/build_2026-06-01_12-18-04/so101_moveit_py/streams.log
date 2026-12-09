@@ -1,0 +1,16 @@
+[0.431s] Invoking command in '/home/rupesh/so101_ws/build/so101_moveit_py': PYTHONPATH=/home/rupesh/so101_ws/build/so101_moveit_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rupesh/so101_ws/install/so101_moveit_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rupesh/so101_ws/build/so101_moveit_py/build --no-deps symlink_data
+[0.612s] running develop
+[0.699s] running egg_info
+[0.699s] writing so101_moveit_py.egg-info/PKG-INFO
+[0.699s] writing dependency_links to so101_moveit_py.egg-info/dependency_links.txt
+[0.699s] writing entry points to so101_moveit_py.egg-info/entry_points.txt
+[0.699s] writing requirements to so101_moveit_py.egg-info/requires.txt
+[0.699s] writing top-level names to so101_moveit_py.egg-info/top_level.txt
+[0.700s] reading manifest file 'so101_moveit_py.egg-info/SOURCES.txt'
+[0.700s] writing manifest file 'so101_moveit_py.egg-info/SOURCES.txt'
+[0.701s] running build_ext
+[0.701s] Creating /home/rupesh/so101_ws/install/so101_moveit_py/lib/python3.10/site-packages/so101-moveit-py.egg-link (link to .)
+[0.702s] 
+[0.702s] Installed /home/rupesh/so101_ws/build/so101_moveit_py
+[0.702s] running symlink_data
+[0.718s] Invoked command in '/home/rupesh/so101_ws/build/so101_moveit_py' returned '0': PYTHONPATH=/home/rupesh/so101_ws/build/so101_moveit_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rupesh/so101_ws/install/so101_moveit_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rupesh/so101_ws/build/so101_moveit_py/build --no-deps symlink_data

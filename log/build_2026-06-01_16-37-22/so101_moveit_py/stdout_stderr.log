@@ -1,0 +1,28 @@
+running develop
+Removing /home/rupesh/so101_ws/install/so101_moveit_py/lib/python3.10/site-packages/so101-moveit-py.egg-link (link to .)
+running egg_info
+writing ../../build/so101_moveit_py/so101_moveit_py.egg-info/PKG-INFO
+writing dependency_links to ../../build/so101_moveit_py/so101_moveit_py.egg-info/dependency_links.txt
+writing entry points to ../../build/so101_moveit_py/so101_moveit_py.egg-info/entry_points.txt
+writing requirements to ../../build/so101_moveit_py/so101_moveit_py.egg-info/requires.txt
+writing top-level names to ../../build/so101_moveit_py/so101_moveit_py.egg-info/top_level.txt
+reading manifest file '../../build/so101_moveit_py/so101_moveit_py.egg-info/SOURCES.txt'
+writing manifest file '../../build/so101_moveit_py/so101_moveit_py.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/rupesh/so101_ws/build/so101_moveit_py/build
+creating /home/rupesh/so101_ws/build/so101_moveit_py/build/lib
+creating /home/rupesh/so101_ws/build/so101_moveit_py/build/lib/so101_moveit_py
+copying so101_moveit_py/__init__.py -> /home/rupesh/so101_ws/build/so101_moveit_py/build/lib/so101_moveit_py
+running install
+running install_lib
+creating /home/rupesh/so101_ws/install/so101_moveit_py/lib/python3.10/site-packages/so101_moveit_py
+copying /home/rupesh/so101_ws/build/so101_moveit_py/build/lib/so101_moveit_py/__init__.py -> /home/rupesh/so101_ws/install/so101_moveit_py/lib/python3.10/site-packages/so101_moveit_py
+byte-compiling /home/rupesh/so101_ws/install/so101_moveit_py/lib/python3.10/site-packages/so101_moveit_py/__init__.py to __init__.cpython-310.pyc
+running install_data
+copying resource/so101_moveit_py -> /home/rupesh/so101_ws/install/so101_moveit_py/share/ament_index/resource_index/packages
+copying package.xml -> /home/rupesh/so101_ws/install/so101_moveit_py/share/so101_moveit_py
+running install_egg_info
+Copying ../../build/so101_moveit_py/so101_moveit_py.egg-info to /home/rupesh/so101_ws/install/so101_moveit_py/lib/python3.10/site-packages/so101_moveit_py-0.0.0-py3.10.egg-info
+running install_scripts
+writing list of installed files to '/home/rupesh/so101_ws/build/so101_moveit_py/install.log'
